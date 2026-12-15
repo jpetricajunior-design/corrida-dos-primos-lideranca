@@ -50,10 +50,15 @@ de Chebyshev de sempre.
 
 | Terminal | Tempo |
 |---|---:|
-| **T3** | **346.426.564.805** |
-| T7 | 268.323.398.926 |
-| T1 | 3.366.639.723 |
-| T9 | 2.241.505.230 |
+| **T3** | **346.426.569.805** |
+| T7 | 268.264.254.926 |
+| T1 | 3.366.523.723 |
+| T9 | 2.241.513.230 |
+
+Conferência: tempos isolados + 10.639.749 ordinais em empate =
+620.309.501.433, o ordinal final exato. (Correção de 2026-12-15: os
+acumulados anteriores tinham erro de soma; os valores acima vêm da soma
+dos 183 relatórios de bloco.)
 
 **Leitura:** T7 lidera agora, mas **T3 é o vencedor histórico** — mais
 tomadas de liderança e mais tempo total em 1º lugar isolado. T1 e T9 ficaram
