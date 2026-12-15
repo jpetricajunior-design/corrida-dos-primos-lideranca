@@ -93,11 +93,12 @@ isolado em bloco algum até a parada.
 - `dados/resumo-final-18-3t.json` — checkpoint final, vezes e tempos.
 - `dados/cortes-por-bloco.csv` — um corte por bloco de 100 bilhões em valor
   (corte, ordinal final, último primo, contadores, líder, amplitude),
-  extraído dos relatórios locais dos blocos. **Cobertura parcial, declarada:**
-  os relatórios locais disponíveis cobrem 135 cortes, de 100 bilhões a
-  13,8 trilhões em valor, com três lacunas (8,2, 8,3 e 8,4 trilhões); os
-  relatórios dos blocos de 13,9 a 18,3 trilhões estão no Drive do autor e
-  não entraram nesta tabela. Nenhuma linha foi interpolada.
+  extraído dos relatórios dos blocos. **Cobertura completa:** os 183 cortes,
+  de 100 bilhões a 18,3 trilhões em valor, sem lacunas — os 48 relatórios
+  que faltavam localmente (8,2, 8,3 e 8,4 trilhões e de 13,9 a 18,3
+  trilhões) foram recuperados do Drive do autor e conferidos linha a linha
+  (soma dos contadores = ordinal − 2, amplitude, líder e checkpoint final).
+  Nenhuma linha foi interpolada.
 - `codigo/corrida_v2.cpp` — motor usado na maior parte da corrida
   (peneira segmentada + pré-peneira). `codigo/corrida_par.cpp` — motor
   paralelo anterior.
